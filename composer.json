@@ -1,5 +1,5 @@
 {
-    "name": "peter-kuehn/php-gedcom",
+    "name": "liberu-genealogy/php-gedcom",
     "description": "A GEDCOM file parser (read + write) for PHP 8.4+",
     "type": "library",
     "keywords": ["gedcom", "parser", "genealogy"],
