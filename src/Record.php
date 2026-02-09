@@ -26,6 +26,26 @@ abstract class Record implements \Gedcom\Models\RecordInterface
 
     private $_name;
 
+    private array $unhandledProperties = [];
+
+    public function setUnhandledProperty(string $property, string $value): void
+    {
+        if (empty($value)) {
+            return;
+        }
+        $this->unhandledProperties[$property] = $value;
+    }
+
+    public function getUnhandledProperties(): array
+    {
+        return $this->unhandledProperties;
+    }
+
+    public function getUnhandledProperty(string $property): ?string
+    {
+        return $this->unhandledProperties[$property] ?? null;
+    }
+
     /**
      * Retrieves the ID of the record.
      *

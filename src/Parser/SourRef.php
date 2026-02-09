@@ -84,6 +84,7 @@ class SourRef extends \Gedcom\Parser\Component
                     }
                     break;
                 default:
+                    $sour->setUnhandledProperty($recordType, trim((string) $record[2]));
                     $parser->logUnhandledRecord(self::class.' @ '.__LINE__);
             }
 
